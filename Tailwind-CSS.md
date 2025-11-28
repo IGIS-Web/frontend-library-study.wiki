@@ -67,9 +67,8 @@
 #### 주요 질문
 
 -   **Q1**
-> "[[제너레이터](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EB%B0%95%EC%84%B1%EA%B2%BD/4%EC%A3%BC%EC%B0%A8-%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%ED%84%B0.md)] 제너레이터에서 yield의 장점 중 하나가, 값이 필요할 때마다 하나씩 생성해서 반환하고 더 이상 필요 없으면 버릴 수 있는 흐름이라고 알고 있습니다.
-이때 next()를 호출할 때마다 제너레이터 함수가 이전에 멈췄던 지점부터 다음 yield를 만날 때까지 실행되는 동작이, 이런 플로우의 동작 원리라고 이해해도 될까요?
-가능하다면 이 내부 동작 원리를 조금 더 자세히 설명해 주실 수 있을까요?"
+> "[[제너레이터](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EB%B0%95%EC%84%B1%EA%B2%BD/4%EC%A3%BC%EC%B0%A8-%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%ED%84%B0.md)] 제너레이터에서 yield의 장점 중 하나가, 값이 필요할 때마다 하나씩 생성해서 반환하고 더 이상 필요 없으면 버릴 수 있는 흐름이라고 알려주셨는데, 
+이때 next()를 호출할 때마다 제너레이터 함수가 어떤식으로 동작하는지 조금 더 자세히 설명해 주실 수 있을까요?"
 
 -   **A1**
 
