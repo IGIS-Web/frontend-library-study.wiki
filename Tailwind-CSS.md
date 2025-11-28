@@ -56,13 +56,22 @@
 
 | 이름 | 주제 | 핵심 키워드 | 발표 자료 |
 |------|------|-------------|-----------|
-| 서재완 | JavaScript JIT | JS에서의 JIT, 런타임 최적화 | [보기](./4주차/서재완/4주차%20-%20JavaScript%20JIT.md) |
-| 김건호 | 최신 CSS문법 Tailwind 적용 및 플러그인 | 플러그인 시스템, 커스텀 유틸리티 | [보기](./4주차/김건호/4주차%20-%20최신%20CSS문법%20tailwind적용%20및%20플러그인%20사용.md) |
-| 김진주 | 인터랙티브 UI | 상태 변화, transition, animation | [보기](./4주차/김진주/4주차%20-%20인터랙티브%20UI.md) |
-| 김형택 | 접근성을 고려한 클래스 | a11y, sr-only, focus-visible | [보기](./4주차/김형택/4주차%20-%20접근성을%20고려한%20클래스.md) |
-| 박성경 | 제너레이터 | CSS 생성 메커니즘 | [보기](./4주차/박성경/4주차-제너레이터.md) |
+| 서재완 | JavaScript JIT | JS에서의 JIT, 런타임 최적화 | [보기](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EC%84%9C%EC%9E%AC%EC%99%84/4%EC%A3%BC%EC%B0%A8%20-%20JavaScript%20JIT.md) |
+| 김건호 | 최신 CSS문법 Tailwind 적용 및 플러그인 | 플러그인 시스템, 커스텀 유틸리티 | [보기](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EA%B9%80%EA%B1%B4%ED%98%B8/4%EC%A3%BC%EC%B0%A8%20-%20%EC%B5%9C%EC%8B%A0%20CSS%EB%AC%B8%EB%B2%95%20tailwind%EC%A0%81%EC%9A%A9%20%EB%B0%8F%20%ED%94%8C%EB%9F%AC%EA%B7%B8%EC%9D%B8%20%EC%82%AC%EC%9A%A9.md) |
+| 김진주 | 인터랙티브 UI | 상태 변화, transition, animation | [보기](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EA%B9%80%EC%A7%84%EC%A3%BC/4%EC%A3%BC%EC%B0%A8%20-%20%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C%20UI.md) |
+| 김형택 | 접근성을 고려한 클래스 | a11y, sr-only, focus-visible | [보기](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EA%B9%80%ED%98%95%ED%83%9D/4%EC%A3%BC%EC%B0%A8%20-%20%EC%A0%91%EA%B7%BC%EC%84%B1%EC%9D%84%20%EA%B3%A0%EB%A0%A4%ED%95%9C%20%ED%81%B4%EB%9E%98%EC%8A%A4.md) |
+| 박성경 | 제너레이터 | CSS 생성 메커니즘 | [보기](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EB%B0%95%EC%84%B1%EA%B2%BD/4%EC%A3%BC%EC%B0%A8-%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%ED%84%B0.md) |
 
 ---
+
+#### 주요 질문
+
+-   **Q1**
+> "[[제너레이터](https://github.com/IGIS-Web/frontend-library-study/blob/main/2_tailwindcss/4%EC%A3%BC%EC%B0%A8/%EB%B0%95%EC%84%B1%EA%B2%BD/4%EC%A3%BC%EC%B0%A8-%EC%A0%9C%EB%84%88%EB%A0%88%EC%9D%B4%ED%84%B0.md)] 제너레이터에서 yield의 장점 중 하나가, 값이 필요할 때마다 하나씩 생성해서 반환하고 더 이상 필요 없으면 버릴 수 있는 흐름이라고 알고 있습니다.
+이때 next()를 호출할 때마다 제너레이터 함수가 이전에 멈췄던 지점부터 다음 yield를 만날 때까지 실행되는 동작이, 이런 플로우의 동작 원리라고 이해해도 될까요?
+가능하다면 이 내부 동작 원리를 조금 더 자세히 설명해 주실 수 있을까요?"
+
+-   **A1**
 
 ## 🎯 실무 적용 사례
 
